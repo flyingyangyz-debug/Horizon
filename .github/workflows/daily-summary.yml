@@ -4,6 +4,8 @@ on:
   schedule:
     # GitHub scheduled workflows use UTC. 23:30 UTC is 07:30 Asia/Shanghai;
     # this intentionally runs early to offset the observed schedule delay.
+# Re-registered 2026-12-04: trivial touch to restore the daily 07:30 schedule after it stopped firing (Nov 24-30). No behavior change.
+
     - cron: '30 23 * * *'
   workflow_dispatch:      # Allow manual trigger
 
